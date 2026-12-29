@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 200" role="img" aria-label="Vesper Ledger">
+  <title>Vesper Ledger — What the record refuses to close.</title>
+  <!-- Seal mark: ledger page whose lines resolve into a keyhole, inside a wax-seal ring -->
+  <g>
+    <circle cx="100" cy="100" r="78" fill="#101014" stroke="#A31621" stroke-width="3"/>
+    <circle cx="100" cy="100" r="66" fill="none" stroke="#B08D57" stroke-width="1"/>
+    <!-- page -->
+    <path d="M72 58 h44 l14 14 v70 H72 z" fill="none" stroke="#E8E1D0" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M116 58 v14 h14" fill="none" stroke="#E8E1D0" stroke-width="4" stroke-linejoin="round"/>
+    <!-- ledger lines -->
+    <line x1="82" y1="86" x2="120" y2="86" stroke="#9A958A" stroke-width="3"/>
+    <line x1="82" y1="98" x2="120" y2="98" stroke="#9A958A" stroke-width="3"/>
+    <!-- keyhole -->
+    <circle cx="101" cy="114" r="7" fill="#A31621"/>
+    <path d="M97 118 h8 l3 14 h-14 z" fill="#A31621"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="205" y="92" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="6" fill="#E8E1D0">VESPER</text>
+  <text x="207" y="142" font-family="Playfair Display, Georgia, 'Times New Roman', serif" font-size="54" font-weight="700" letter-spacing="14" fill="#E8E1D0">LEDGER</text>
+  <line x1="208" y1="158" x2="560" y2="158" stroke="#A31621" stroke-width="3"/>
+  <text x="208" y="182" font-family="'IBM Plex Mono', 'Courier New', monospace" font-size="15" letter-spacing="4" fill="#9A958A">TRUE MYSTERIES, DOCUMENTED</text>
+</svg>
